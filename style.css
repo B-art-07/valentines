@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ff4d6d, #ff8fab);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* HEART BACKGROUND */
+.heart {
+  position: absolute;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); }
+  100% { transform: translateY(-10vh); }
+}
+
+/* MAIN CARD */
+.card {
+  z-index: 10;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  text-shadow: 2px 2px 8px #000;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+#yesBtn {
+  background: #00ff9c;
+  color: #000;
+}
+
+#noBtn {
+  background: #ff0000;
+  color: #fff;
+  position: relative;
+}
+
+/* RESULT */
+#result {
+  display: none;
+  margin-top: 30px;
+}
+
+#result h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  text-shadow: 2px 2px 6px black;
+  margin-bottom: 15px;
+}
+
+#result img {
+  width: 220px;
+  border-radius: 20px;
+}
+
+/* GRAFFITI */
+.graffiti {
+  position: absolute;
+  font-size: 30px;
+  animation: pop 1s ease forwards;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
